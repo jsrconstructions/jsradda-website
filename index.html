@@ -1,36 +1,1085 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#10151d">
-<meta name="description" content="JSR Adda — a simpler way to connect with local home-service professionals. Coming soon to Kadapa.">
-<meta name="keywords" content="JSR Adda, JSRAdda, home services in Kadapa, home services Kadapa, home repair services Kadapa, local service providers Kadapa, home maintenance Kadapa, plumbing services Kadapa, electrician in Kadapa, electrical services Kadapa, cleaning services Kadapa, appliance repair Kadapa, home service booking, online home services, local professionals, trusted home services, home service app Andhra Pradesh, home services Andhra Pradesh, IntiMitra, formerly IntiMitra">
-<meta property="og:title" content="JSR Adda — Home services, made simpler">
-<meta property="og:description" content="Your home. Your people. One adda. Coming soon to Kadapa.">
-<meta name="description" content="JSR Adda connects customers with local home-service professionals in Kadapa, Andhra Pradesh. Discover home repairs, plumbing, electrical work, cleaning and more. Coming soon.">
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="JSR Adda | Home Services in Kadapa">
-<meta property="og:description" content="Your home. Your people. One adda. Discover local home-service professionals in Kadapa. Coming soon.">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<title>JSR Adda | Home Services in Kadapa</title>
-<style>
-:root{--bg:#0d1218;--panel:rgba(255,255,255,.055);--border:rgba(255,255,255,.12);--text:#f6f7f9;--muted:#a9b4c2;--lime:#c8f169;--ink:#121811;--max:1160px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--text);background:radial-gradient(ellipse at 80% 12%,rgba(113,224,207,.12),transparent 34%),radial-gradient(ellipse at 12% 28%,rgba(200,241,105,.10),transparent 30%),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit}.wrap{width:min(var(--max),calc(100% - 40px));margin:0 auto}header{padding:24px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:-.04em;font-size:1.25rem}.mark{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;color:var(--ink);background:var(--lime);font-weight:950;letter-spacing:-.08em;box-shadow:0 8px 28px rgba(200,241,105,.18)}.nav-note{color:var(--muted);font-size:.9rem}
-.hero{padding:clamp(60px,10vw,126px) 0 84px;display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--lime);font-weight:750;font-size:.82rem;letter-spacing:.13em;text-transform:uppercase}.dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 5px rgba(200,241,105,.12)}h1{margin:22px 0;font-size:clamp(3rem,7vw,6.25rem);line-height:.98;letter-spacing:-.075em;max-width:760px}h1 span{color:var(--lime)}.lead{color:var(--muted);font-size:clamp(1.05rem,2vw,1.22rem);max-width:610px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.button{display:inline-flex;justify-content:center;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;font-weight:800;text-decoration:none;border:1px solid transparent;transition:transform .2s ease}.button:hover{transform:translateY(-2px)}.primary{background:var(--lime);color:var(--ink)}.secondary{border-color:var(--border);background:rgba(255,255,255,.03)}.small-note{margin-top:16px;color:#7f8b9b;font-size:.85rem}
-.visual{position:relative;min-height:430px;display:grid;place-items:center}.orbit{position:absolute;border:1px solid rgba(255,255,255,.10);border-radius:50%;width:360px;height:360px}.orbit.two{width:280px;height:280px;border-style:dashed;animation:spin 48s linear infinite}.glow{position:absolute;width:230px;height:230px;border-radius:50%;background:rgba(200,241,105,.15);filter:blur(38px)}.service-card{position:absolute;display:flex;align-items:center;gap:12px;padding:14px 17px;border:1px solid var(--border);border-radius:18px;background:rgba(20,28,37,.86);box-shadow:0 20px 70px rgba(0,0,0,.22);backdrop-filter:blur(12px)}.service-card strong{display:block;font-size:.93rem}.service-card small{color:var(--muted);font-size:.78rem}.emoji{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:rgba(255,255,255,.08);font-size:1.35rem}.c1{top:45px;left:0}.c2{top:145px;right:-6px}.c3{bottom:95px;left:-10px}.c4{bottom:22px;right:18px}.core{position:relative;z-index:1;width:142px;height:142px;border-radius:42px;display:grid;place-items:center;background:linear-gradient(135deg,var(--lime),#e6ffb2);color:var(--ink);transform:rotate(-7deg);box-shadow:0 24px 80px rgba(200,241,105,.2)}.core span{font-size:2.8rem;font-weight:950;letter-spacing:-.12em;transform:rotate(7deg)}
-.section{padding:68px 0}.section-head{max-width:700px;margin-bottom:28px}h2{margin:0 0 12px;font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.055em;line-height:1.08}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tile{padding:25px;border:1px solid var(--border);border-radius:22px;background:var(--panel)}.tile .emoji{margin-bottom:24px}.tile h3{margin:0 0 8px;font-size:1.15rem}.tile p{margin:0;color:var(--muted);font-size:.96rem}.banner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(26px,5vw,48px);border-radius:28px;color:var(--ink);background:linear-gradient(115deg,var(--lime),#dff8a7)}.banner h2{max-width:650px}.banner p{margin:0;max-width:650px;color:#35432a}.banner .button{flex-shrink:0;background:#121811;color:white}footer{padding:32px 0 40px;color:#8793a2;font-size:.88rem}.footer-row{display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid var(--border);padding-top:24px}.rebrand{margin-top:8px;color:#687687;font-size:.78rem}@keyframes spin{to{transform:rotate(360deg)}}
-@media(max-width:850px){.hero{grid-template-columns:1fr;gap:20px;padding-top:62px}.visual{min-height:390px;max-width:570px;width:100%;margin:0 auto}.grid{grid-template-columns:1fr}.banner{align-items:flex-start;flex-direction:column}.c1{left:2%}.c2{right:1%}.c3{left:0}.c4{right:2%}}
-@media(max-width:480px){.wrap{width:min(var(--max),calc(100% - 28px))}.nav-note{display:none}.visual{min-height:330px;transform:scale(.92);transform-origin:top center;margin-bottom:-20px}.orbit{width:290px;height:290px}.orbit.two{width:220px;height:220px}.core{width:112px;height:112px;border-radius:34px}.core span{font-size:2.25rem}.service-card{padding:10px 11px;gap:8px}.emoji{width:34px;height:34px;font-size:1.1rem}.service-card strong{font-size:.8rem}.service-card small{font-size:.68rem}.c1{top:10px}.c2{top:100px}.c3{bottom:72px}.c4{bottom:5px}.footer-row{align-items:flex-start;flex-direction:column}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
-</style></head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101812">
+
+  <title>JSR Adda | Home Services Made Simple</title>
+
+  <meta name="description" content="JSR Adda makes it easier to connect with local home-service professionals. Discover plumbing, electrical, cleaning, repairs and home maintenance services.">
+  <meta name="keywords" content="JSR Adda, home services, home maintenance, plumbing services, electrician, appliance repair, cleaning services, painting, local professionals, home repairs">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:title" content="JSR Adda | Your Home. Your People. One Adda.">
+  <meta property="og:description" content="A simpler way to connect with home-service professionals. Discover services and get the help your home needs.">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary">
+
+  <link rel="canonical" href="https://jsradda.com/">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "JSR Adda",
+    "url": "https://jsradda.com/",
+    "description": "A platform connecting customers with local home-service professionals.",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+91-70137-32328",
+      "contactType": "customer enquiries",
+      "availableLanguage": ["English"]
+    },
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "JSR Constructions Group"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #101812;
+      --surface: #19241d;
+      --surface-hover: #202d24;
+      --border: rgba(255,255,255,.10);
+      --text: #f6f8f4;
+      --muted: #a6b3a7;
+      --lime: #c8f169;
+      --ink: #172013;
+      --green: #25d366;
+      --max: 1160px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(
+          ellipse at 80% 10%,
+          rgba(113,224,207,.09),
+          transparent 34%
+        ),
+        radial-gradient(
+          ellipse at 10% 25%,
+          rgba(200,241,105,.08),
+          transparent 32%
+        ),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui,
+        -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    /* HEADER */
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(16,24,18,.82);
+      backdrop-filter: blur(16px);
+    }
+
+    .nav {
+      height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.28rem;
+      font-weight: 850;
+      letter-spacing: -.05em;
+    }
+
+    .logo {
+      width: 43px;
+      height: 43px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: var(--lime);
+      color: var(--ink);
+      font-weight: 950;
+      letter-spacing: -.08em;
+      box-shadow: 0 8px 28px rgba(200,241,105,.16);
+    }
+
+    .nav-note {
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    /* HERO */
+
+    .hero {
+      padding: clamp(65px, 10vw, 115px) 0 85px;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 65px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--lime);
+      font-size: .8rem;
+      font-weight: 800;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--lime);
+      box-shadow: 0 0 0 5px rgba(200,241,105,.12);
+    }
+
+    h1 {
+      font-size: clamp(3.2rem, 7vw, 6.1rem);
+      line-height: .99;
+      letter-spacing: -.075em;
+      margin: 23px 0;
+      max-width: 760px;
+    }
+
+    h1 span {
+      color: var(--lime);
+    }
+
+    .lead {
+      color: var(--muted);
+      max-width: 590px;
+      font-size: clamp(1.05rem, 2vw, 1.2rem);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 32px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 51px;
+      padding: 0 23px;
+      border-radius: 50px;
+      font-weight: 800;
+      transition: transform .2s ease, background .2s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+    }
+
+    .primary {
+      background: var(--lime);
+      color: var(--ink);
+    }
+
+    .primary:hover {
+      background: #dcff93;
+    }
+
+    .secondary {
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.035);
+    }
+
+    .secondary:hover {
+      background: rgba(255,255,255,.08);
+    }
+
+    .trust-note {
+      margin-top: 17px;
+      color: #849185;
+      font-size: .85rem;
+    }
+
+    /* HERO VISUAL */
+
+    .hero-visual {
+      position: relative;
+      min-height: 430px;
+      display: grid;
+      place-items: center;
+    }
+
+    .orbit {
+      position: absolute;
+      width: 355px;
+      height: 355px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,.11);
+    }
+
+    .orbit.two {
+      width: 275px;
+      height: 275px;
+      border-style: dashed;
+      animation: spin 50s linear infinite;
+    }
+
+    .glow {
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: rgba(200,241,105,.15);
+      filter: blur(40px);
+    }
+
+    .hero-core {
+      position: relative;
+      z-index: 1;
+      width: 150px;
+      height: 150px;
+      display: grid;
+      place-items: center;
+      border-radius: 43px;
+      background: linear-gradient(135deg,var(--lime),#e6ffb2);
+      color: var(--ink);
+      font-size: 2.9rem;
+      font-weight: 950;
+      letter-spacing: -.12em;
+      transform: rotate(-7deg);
+      box-shadow: 0 25px 80px rgba(200,241,105,.2);
+    }
+
+    .hero-core span {
+      transform: rotate(7deg);
+    }
+
+    .floating {
+      position: absolute;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 13px 16px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: rgba(28,39,31,.94);
+      box-shadow: 0 15px 45px rgba(0,0,0,.2);
+      backdrop-filter: blur(12px);
+      font-weight: 750;
+    }
+
+    .floating small {
+      display: block;
+      color: var(--muted);
+      font-size: .75rem;
+      font-weight: 500;
+    }
+
+    .float-icon {
+      width: 39px;
+      height: 39px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: rgba(255,255,255,.08);
+      font-size: 1.25rem;
+    }
+
+    .f1 { top: 42px; left: 0; }
+    .f2 { top: 145px; right: -8px; }
+    .f3 { bottom: 100px; left: -8px; }
+    .f4 { bottom: 20px; right: 12px; }
+
+    /* COMMON SECTIONS */
+
+    .section {
+      padding: 75px 0;
+    }
+
+    .section-head {
+      max-width: 690px;
+      margin-bottom: 34px;
+    }
+
+    h2 {
+      font-size: clamp(2rem,4vw,3.15rem);
+      line-height: 1.12;
+      letter-spacing: -.055em;
+      margin: 12px 0;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      margin: 0;
+      font-size: 1rem;
+    }
+
+    /* SERVICES */
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 17px;
+    }
+
+    .service {
+      padding: 27px;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      background: var(--surface);
+      transition: .22s ease;
+    }
+
+    .service:hover {
+      transform: translateY(-5px);
+      border-color: rgba(200,241,105,.38);
+      background: var(--surface-hover);
+    }
+
+    .service-icon {
+      width: 51px;
+      height: 51px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 22px;
+      border-radius: 15px;
+      background: rgba(255,255,255,.07);
+      font-size: 1.65rem;
+    }
+
+    .service h3 {
+      margin: 0 0 8px;
+      font-size: 1.12rem;
+    }
+
+    .service p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .94rem;
+    }
+
+    .service small {
+      display: inline-block;
+      margin-top: 16px;
+      color: var(--lime);
+      font-weight: 700;
+      font-size: .8rem;
+    }
+
+    /* HOW IT WORKS */
+
+    .how {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 17px;
+    }
+
+    .step {
+      padding: 27px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      background: var(--surface);
+    }
+
+    .step-number {
+      color: var(--lime);
+      font-size: 1.55rem;
+      font-weight: 900;
+    }
+
+    .step h3 {
+      margin: 13px 0 7px;
+    }
+
+    .step p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .94rem;
+    }
+
+    /* COMMUNITY BANNER */
+
+    .local-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+      padding: clamp(28px,5vw,48px);
+      border-radius: 28px;
+      color: var(--ink);
+      background: linear-gradient(115deg,var(--lime),#e3f8b5);
+    }
+
+    .local-banner h2 {
+      max-width: 640px;
+    }
+
+    .local-banner p {
+      max-width: 640px;
+      margin: 0;
+      color: #35432a;
+    }
+
+    .dark-btn {
+      flex-shrink: 0;
+      background: var(--ink);
+      color: white;
+    }
+
+    .dark-btn:hover {
+      background: #263323;
+    }
+
+    /* PROFESSIONALS */
+
+    .professional {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 35px;
+      align-items: center;
+      padding: 36px;
+      border: 1px solid var(--border);
+      border-radius: 25px;
+      background: var(--surface);
+    }
+
+    .professional h2 {
+      margin-top: 12px;
+    }
+
+    .professional p {
+      max-width: 650px;
+      color: var(--muted);
+    }
+
+    /* CONTACT */
+
+    .contact {
+      padding: 95px 0;
+      text-align: center;
+    }
+
+    .contact-content {
+      max-width: 680px;
+      margin: auto;
+    }
+
+    .contact h2 {
+      margin-top: 17px;
+    }
+
+    .contact p {
+      color: var(--muted);
+      max-width: 560px;
+      margin: 16px auto;
+    }
+
+    .phone {
+      margin: 25px 0;
+      font-size: 1.45rem;
+      font-weight: 850;
+      letter-spacing: -.02em;
+    }
+
+    .whatsapp-btn {
+      background: var(--green);
+      color: #07351a;
+      min-height: 55px;
+      padding: 0 28px;
+    }
+
+    .whatsapp-btn:hover {
+      background: #49e184;
+    }
+
+    .contact-note {
+      font-size: .83rem;
+      color: #829083;
+      margin-top: 17px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 30px 0 38px;
+      border-top: 1px solid var(--border);
+      color: #879487;
+      font-size: .88rem;
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .footer-brand {
+      color: var(--text);
+      font-weight: 850;
+      font-size: 1rem;
+    }
+
+    .footer-sub {
+      margin-top: 5px;
+      font-size: .8rem;
+      color: #687668;
+    }
+
+    /* ANIMATIONS */
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:850px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding-top: 70px;
+      }
+
+      .hero-visual {
+        min-height: 390px;
+        max-width: 570px;
+        width: 100%;
+        margin: auto;
+      }
+
+      .services,
+      .how {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .local-banner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .professional {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media(max-width:550px) {
+      .wrap {
+        width: calc(100% - 30px);
+      }
+
+      .nav {
+        height: 70px;
+      }
+
+      .nav-note {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 65px;
+      }
+
+      .hero-visual {
+        min-height: 340px;
+        transform: scale(.92);
+        transform-origin: top center;
+        margin-bottom: -20px;
+      }
+
+      .orbit {
+        width: 290px;
+        height: 290px;
+      }
+
+      .orbit.two {
+        width: 220px;
+        height: 220px;
+      }
+
+      .hero-core {
+        width: 115px;
+        height: 115px;
+        border-radius: 34px;
+        font-size: 2.3rem;
+      }
+
+      .floating {
+        padding: 10px 11px;
+        gap: 8px;
+        font-size: .82rem;
+      }
+
+      .floating small {
+        font-size: .67rem;
+      }
+
+      .float-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 1.05rem;
+      }
+
+      .f1 { top: 10px; left: 0; }
+      .f2 { top: 95px; right: 0; }
+      .f3 { bottom: 72px; left: 0; }
+      .f4 { bottom: 4px; right: 0; }
+
+      .services,
+      .how {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 58px 0;
+      }
+
+      .service {
+        padding: 23px;
+      }
+
+      .local-banner {
+        padding: 28px;
+      }
+
+      .professional {
+        padding: 26px;
+      }
+
+      .contact {
+        padding: 70px 0;
+      }
+
+      .footer-row {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
 <body>
-<header><div class="wrap nav"><a class="brand" href="#" aria-label="JSR Adda home"><span class="mark">JSR</span><span>JSR Adda</span></a><span class="nav-note">A better way to get things done at home.</span></div></header>
-<main>
-<section class="wrap hero"><div><div class="eyebrow"><span class="dot"></span> Coming soon to Kadapa</div><h1>Your home.<br>Your people.<br><span>One adda.</span></h1><p class="lead">From everyday fixes to the jobs you keep putting off, JSR Adda is being built to help you connect with local service professionals—simply, reliably, and close to home.</p><div class="actions"><a class="button primary" href="#services">Explore what’s coming <span aria-hidden="true">&nbsp;↗</span></a><a class="button secondary" href="mailto:jsradda79@gmail.com?subject=Hello%20JSR%20Adda&amp;body=Hi%20JSR%20Adda%20Team%2C%0A%0AI%20would%20like%20to%20know%20more%20about%20your%20services.%0A%0AThank%20you.">Get in touch</a></div><p class="small-note">Built for local homes and local professionals. Launch details coming soon.</p></div>
-<div class="visual" aria-label="Illustration of home services"><div class="glow"></div><div class="orbit"></div><div class="orbit two"></div><div class="core"><span>JSR</span></div><div class="service-card c1"><span class="emoji" aria-hidden="true">🔧</span><span><strong>Repairs</strong><small>Small fixes, sorted</small></span></div><div class="service-card c2"><span class="emoji" aria-hidden="true">⚡</span><span><strong>Electrical</strong><small>Help when you need it</small></span></div><div class="service-card c3"><span class="emoji" aria-hidden="true">🧹</span><span><strong>Home care</strong><small>More time for you</small></span></div><div class="service-card c4"><span class="emoji" aria-hidden="true">🛠️</span><span><strong>Local experts</strong><small>People nearby</small></span></div></div></section>
-<section class="section" id="services"><div class="wrap"><div class="section-head"><div class="eyebrow"><span class="dot"></span> The idea</div><h2>Good help, closer to home.</h2><p>JSR Adda is creating a simpler way to discover and request home services in your area, while helping skilled local professionals connect with customers.</p></div><div class="grid"><article class="tile"><span class="emoji" aria-hidden="true">🏠</span><h3>For your home</h3><p>Find help for repairs, maintenance and everyday home needs from one convenient place.</p></article><article class="tile"><span class="emoji" aria-hidden="true">🤝</span><h3>For local professionals</h3><p>Help local service providers showcase what they do and connect with people who need their skills.</p></article><article class="tile"><span class="emoji" aria-hidden="true">📍</span><h3>Made for the neighbourhood</h3><p>Starting with Kadapa, with a focus on useful local services and a straightforward experience.</p></article></div></div></section>
-<section class="wrap section"><div class="banner"><div><h2>We’re getting the adda ready.</h2><p>JSR Adda is under development. Want to partner with us or ask about the launch? Send us a message and we’ll get back to you when contact channels are ready.</p></div><a class="button" href="mailto:jsradda79@gmail.com?subject=Hello%20JSR%20Adda&amp;body=Hi%20JSR%20Adda%20Team%2C%0A%0AI%20would%20like%20to%20know%20more%20about%20your%20services.%0A%0AThank%20you.">Say hello ↗</a></div></section>
-</main><footer><div class="wrap footer-row"><div><strong style="color:#f6f7f9">JSR Adda</strong><div class="rebrand">A JSR Constructions Group initiative.</div></div><div>© <span id="year"></span> JSR Adda. All rights reserved.</div></div></footer>
-<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
-</body></html>
+
+  <!-- HEADER -->
+
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#" aria-label="JSR Adda home">
+        <span class="logo">JSR</span>
+        <span>JSR Adda</span>
+      </a>
+
+      <span class="nav-note">
+        A better way to get things done at home.
+      </span>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+
+    <section class="wrap hero">
+
+      <div>
+        <div class="eyebrow">
+          <span class="dot"></span>
+          Home services, made simpler
+        </div>
+
+        <h1>
+          Your home.<br>
+          Your people.<br>
+          <span>One Adda.</span>
+        </h1>
+
+        <p class="lead">
+          From everyday repairs to essential home maintenance,
+          JSR Adda helps you connect with local service professionals
+          and find the right help for your home.
+        </p>
+
+        <div class="actions">
+          <a class="btn primary" href="#services">
+            Explore services <span>&nbsp;↗</span>
+          </a>
+
+          <a class="btn secondary" href="#contact">
+            Get in touch
+          </a>
+        </div>
+
+        <p class="trust-note">
+          Connecting households with skilled local professionals.
+        </p>
+      </div>
+
+      <div class="hero-visual"
+           aria-label="Illustration of home services">
+
+        <div class="glow"></div>
+        <div class="orbit"></div>
+        <div class="orbit two"></div>
+
+        <div class="hero-core">
+          <span>JSR</span>
+        </div>
+
+        <div class="floating f1">
+          <span class="float-icon">🔧</span>
+          <span>
+            Repairs
+            <small>Small fixes, sorted</small>
+          </span>
+        </div>
+
+        <div class="floating f2">
+          <span class="float-icon">⚡</span>
+          <span>
+            Electrical
+            <small>Help when you need it</small>
+          </span>
+        </div>
+
+        <div class="floating f3">
+          <span class="float-icon">🧹</span>
+          <span>
+            Home care
+            <small>More time for you</small>
+          </span>
+        </div>
+
+        <div class="floating f4">
+          <span class="float-icon">🛠️</span>
+          <span>
+            Local experts
+            <small>People nearby</small>
+          </span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SERVICES -->
+
+    <section class="section" id="services">
+      <div class="wrap">
+
+        <div class="section-head">
+          <div class="eyebrow">What we offer</div>
+
+          <h2>Everything your home needs.</h2>
+
+          <p>
+            Discover convenient home services, connect with skilled
+            professionals and make everyday home maintenance simpler.
+          </p>
+        </div>
+
+        <div class="services">
+
+          <article class="service">
+            <div class="service-icon">🔧</div>
+            <h3>Plumbing</h3>
+            <p>
+              Tap repairs, leakages, bathroom fittings and
+              general plumbing requirements.
+            </p>
+            <small>Home maintenance</small>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">⚡</div>
+            <h3>Electrical</h3>
+            <p>
+              Electrical repairs, wiring, switches, fans
+              and lighting installations.
+            </p>
+            <small>Electrical work</small>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">❄️</div>
+            <h3>Appliance repairs</h3>
+            <p>
+              Assistance with common household appliance
+              repair and maintenance needs.
+            </p>
+            <small>Appliance care</small>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">🧹</div>
+            <h3>Cleaning</h3>
+            <p>
+              Home cleaning and everyday household
+              maintenance services.
+            </p>
+            <small>Home care</small>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">🎨</div>
+            <h3>Painting</h3>
+            <p>
+              Interior and exterior painting, touch-ups
+              and home improvement work.
+            </p>
+            <small>Home improvement</small>
+          </article>
+
+          <article class="service">
+            <div class="service-icon">🏠</div>
+            <h3>Other home services</h3>
+            <p>
+              Have a specific requirement? Tell us what
+              you need and we'll help you explore options.
+            </p>
+            <small>More services to come</small>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+
+    <section class="section">
+      <div class="wrap">
+
+        <div class="section-head">
+          <div class="eyebrow">Simple by design</div>
+
+          <h2>Getting help shouldn't be complicated.</h2>
+
+          <p>
+            We're working towards a straightforward experience
+            for customers and local professionals.
+          </p>
+        </div>
+
+        <div class="how">
+
+          <article class="step">
+            <div class="step-number">01</div>
+            <h3>Tell us what you need</h3>
+            <p>
+              Share your home-service requirement and
+              let us understand how we can help.
+            </p>
+          </article>
+
+          <article class="step">
+            <div class="step-number">02</div>
+            <h3>Connect locally</h3>
+            <p>
+              Explore connections with suitable local
+              service professionals.
+            </p>
+          </article>
+
+          <article class="step">
+            <div class="step-number">03</div>
+            <h3>Get things done</h3>
+            <p>
+              Discuss availability, service details and
+              pricing directly with the professional.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMUNITY BANNER -->
+
+    <section class="wrap section">
+      <div class="local-banner">
+
+        <div>
+          <h2>Good help. Right around the corner.</h2>
+
+          <p>
+            We believe skilled local professionals deserve
+            better opportunities, and every household deserves
+            an easier way to find the help it needs.
+          </p>
+        </div>
+
+        <a class="btn dark-btn" href="#contact">
+          Let's connect <span>&nbsp;↗</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- PROFESSIONALS -->
+
+    <section class="section">
+      <div class="wrap">
+
+        <div class="professional">
+
+          <div>
+            <div class="eyebrow">For service professionals</div>
+
+            <h2>Your skills deserve more visibility.</h2>
+
+            <p>
+              Are you a plumber, electrician, technician,
+              painter or home-service professional?
+
+              Connect with JSR Adda and explore opportunities
+              to showcase your skills and reach more customers.
+            </p>
+          </div>
+
+          <a class="btn primary whatsapp-link"
+             href="#"
+             target="_blank"
+             rel="noopener noreferrer"
+             data-message="Hello JSR Adda! I am a service professional interested in joining your network. Please share more details.">
+            Become a partner ↗
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-content">
+
+        <div class="eyebrow">Let's connect</div>
+
+        <h2>Have something in mind?</h2>
+
+        <p>
+          Looking for a home service? Interested in becoming
+          a service partner? Or simply want to know more about
+          JSR Adda?
+
+          We'd love to hear from you.
+        </p>
+
+        <div class="phone">
+          +91 70137 32328
+        </div>
+
+        <a class="btn whatsapp-btn whatsapp-link"
+           href="#"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-message="Hello JSR Adda! I would like to know more about your services. My requirement:">
+          Chat with us on WhatsApp ↗
+        </a>
+
+        <p class="contact-note">
+          Your message will open in WhatsApp. Review and send it
+          from your own account.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="wrap footer-row">
+
+      <div>
+        <div class="footer-brand">JSR Adda</div>
+
+        <div class="footer-sub">
+          A JSR Constructions Group initiative.
+        </div>
+
+        <div class="footer-sub">
+          Making home services simpler, one connection at a time.
+        </div>
+      </div>
+
+      <div>
+        © <span id="year"></span> JSR Adda. All rights reserved.
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- WHATSAPP CONFIGURATION -->
+
+  <script>
+    (() => {
+      const WHATSAPP_NUMBER = "917013732328";
+
+      const DEFAULT_MESSAGE =
+        "Hello JSR Adda!\n\n" +
+        "I would like to know more about your services.\n\n" +
+        "My requirement: ";
+
+      document.querySelectorAll(".whatsapp-link").forEach(link => {
+        const message =
+          link.dataset.message || DEFAULT_MESSAGE;
+
+        link.href =
+          "https://wa.me/" +
+          WHATSAPP_NUMBER +
+          "?text=" +
+          encodeURIComponent(message);
+      });
+
+      document.getElementById("year").textContent =
+        new Date().getFullYear();
+    })();
+  </script>
+
+</body>
+</html>
